@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>RPG</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div id="game">
+            <div id="top-bar">
+                <h1>RPG</h1>
+            </div>
+
+            <div id="main-content">
+                <div id="map">
+                    <div id="map-grid">
+                        <!-- row1 -->
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+
+                        <!-- row2 -->
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+
+                        <!-- row3 -->
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+
+                        <!-- row4 -->
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+
+                        <!-- row5 -->
+                        <div class="tile"></div>
+                        <div class="tile player"></div>
+                        <div class="tile water"></div>
+                        <div class="tile water"></div>
+                        <div class="tile"></div>
+                        <div class="tile forest"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+
+                        <!-- row6 -->
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+
+                        <!-- row7 -->
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+
+                        <!-- row8 -->
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+                        <div class="tile"></div>
+
+                    </div>
+                    <div id="movement-controls">
+                        <button id="move-up">↑</button>
+                        <button id="move-left">←</button>
+                        <button id="move-down">↓</button>
+                        <button id="move-right">→</button>
+                    </div>
+                </div>
+
+                <div id="encounter-screen">
+                    <h2> You encountered a wolf!</h2>
+
+                    <p>A wild wolf blocks your path</p>
+
+                    <button id="begin-battle">
+                        Begin Battle
+                    </button>
+
+                </div>
+
+                <div id="battle-screen">
+
+                    <header id="battle-header">
+                        <p id="battle-header-title">
+                            BATTLE
+                        </p>
+                        <div id="turn-info">
+                            <p id="elapsed-time">
+                                Elapsed time: 0
+                            </p>
+
+                            <p id="actual-turn">
+                                Your Turn
+                            </p>
+
+                        </div>
+                    </header>
+
+                    <section id="combatants">
+                        <div class="combatant-panel">
+                            <h2 class="combatant-text"> 
+                            Fernando 
+                            </h2>
+
+                            <p class="combatant-image player-image">
+                                --Player Sprite--
+                            </p>
+
+                            <p id="combat-player-hp" class="combatant-hp">
+                                HP: 100/100
+                            </p>
+
+                            <div class="combat-stat-bar">
+                                <div class="combat-player-hp-fill"></div>
+                            </div>
+
+                            <p id="player-combat-speed-stat-text">
+                                Speed: 10
+                            </p>
+                        </div>
+                        
+                        <div class="combatant-panel">
+                            <h2 class="combatant-text">
+                                Wolf
+                            </h2>
+
+                            <p class="combatant-image wolf-image">
+                                --Wolf Sprite--
+                            </p>
+
+                            <p id="wolf-hp" class="combatant-hp">
+                                HP: 30/30
+                            </p>
+
+                            <div class="combat-stat-bar">
+                                <div class="combat-wolf-hp-fill"></div>
+                            </div>
+
+                            <p>
+                                Speed: 20
+                            </p>
+                        </div>
+                    </section>
+
+                    <div id="combat-log">
+                        <p id="battle-message"></p>
+                        <p id="defeat-message"></p>
+                    </div>
+                    
+
+                    <div id="battle-actions">
+                        <button id="attack-button">
+                            Attack
+                        </button>
+                        <button id="next-turn-button">
+                            Next turn
+                        </button>
+                        <button>
+                            Skills
+                        </button>
+                        <button>
+                            Inventory
+                        </button>
+                        <button>
+                            Run
+                        </button>
+                        <button id="continue-button">
+                            Continue
+                        </button>
+
+                        <button id="restart-button">
+                            Restart
+                        </button>
+                    </div>
+                    
+                    
+                </div>
+
+                <div id="character-panel">
+                    <h2>Fernando</h2>
+                    <p id="player-level-text"> Level: 1</p>
+                    <p id="player-xp-text"> Exp: 0/1000</p>
+                    <div class="stat-bar">
+                        <div class="xp-fill"></div>
+                    </div>
+                    <hr>
+                    <p id="player-hp-text">
+                        HP: 100/100
+                    </p>
+                    <div class="stat-bar">
+                        <div class="hp-fill"></div>
+                    </div>
+
+                    <p>MP: 50/50</p>
+                    <div class="stat-bar">
+                        <div class="mp-fill">
+
+                        </div>
+                    </div>
+
+                    <p id="player-attack-text">Attack: 10</p>
+                    <p id="player-defense-text">Defense: 8</p>
+                    <p id="player-speed-text">Speed: 10</p>
+                </div>
+            </div>
+            <div id="bottom-menu">
+                <button>Inventory</button>
+                <button>Skills</button>
+                <button>Quests</button>
+                <button>Character</button>
+                <button>Map</button>
+            </div>
+        </div>
+
+        <script type="module" src="index.js"></script>
+    </body>
+</html>
